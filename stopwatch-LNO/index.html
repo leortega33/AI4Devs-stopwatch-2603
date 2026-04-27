@@ -1,0 +1,81 @@
+
+---
+
+# 🧩 index.html
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cronómetro & Cuenta atrás</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #d3d3d3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    .display {
+      background: #cfd3e6;
+      border: 5px solid #333;
+      border-radius: 20px;
+      font-size: 80px;
+      padding: 20px 40px;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    button {
+      font-size: 24px;
+      padding: 20px 40px;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+    }
+
+    .start {
+      background: #00ff00;
+    }
+
+    .clear {
+      background: #ff0000;
+      color: white;
+    }
+
+    .mode {
+      background: #007bff;
+      color: white;
+      margin-bottom: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <button class="mode" id="modeBtn">Modo: Cronómetro</button>
+
+  <div class="display" id="display">00:00:00</div>
+
+  <div class="buttons">
+    <button class="start" id="startBtn">Start</button>
+    <button class="clear" id="clearBtn">Clear</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
